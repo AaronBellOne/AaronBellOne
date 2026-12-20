@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello there, I'm AaronBellOne
 
-<!--
-**AaronBellOne/AaronBellOne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer. Enjoy the process.
 
-Here are some ideas to get you started:
+- 🎯 Interested in debugging and Linux
+- 📍 Based in Salzburg, Austria
+- 🌱 Learning French and Thai
+- 💬 Ask me about side projects
+- 🔨 Building a parser for an obscure format
+- 📍 Around Salzburg, Austria
+- Go & PostgreSQL, Zig, Kotlin & Android, JavaScript, Rust & WebAssembly, Swift & iOS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Feel free to reach out if something here resonates._
